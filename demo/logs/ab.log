@@ -1,0 +1,32 @@
+===== A/B =====
+httproute.gateway.networking.k8s.io/task-tracker configured
+Пробрасываю :8888 -> envoy-gateway-system/svc/envoy-deploy-demo-eg-5fca8c15:80
+Трафик на http://localhost:8888/api/info (заголовок: нет). Ctrl-C — стоп.
+-------------------------------------------------------------------
+23:55:21 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-xqr4x
+23:55:21 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-xqr4x
+23:55:21 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-872np
+23:55:22 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-xqr4x
+23:55:22 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-872np
+23:55:22 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-xqr4x
+23:55:23 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-xqr4x
+23:55:23 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-xqr4x
+23:55:23 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-872np
+23:55:24 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-872np
+---- ИТОГО: всего=10, ошибок=0 ----
+  1.1.0         10  (100.0%)
+Пробрасываю :8888 -> envoy-gateway-system/svc/envoy-deploy-demo-eg-5fca8c15:80
+Трафик на http://localhost:8888/api/info (заголовок: x-user-group: beta). Ctrl-C — стоп.
+-------------------------------------------------------------------
+23:55:25 | version=1.2.0    instance=v2         host=task-tracker-v2-68f9665bdc-kxbmz
+23:55:25 | version=1.2.0    instance=v2         host=task-tracker-v2-68f9665bdc-kxbmz
+23:55:25 | version=1.2.0    instance=v2         host=task-tracker-v2-68f9665bdc-kxbmz
+23:55:26 | version=1.2.0    instance=v2         host=task-tracker-v2-68f9665bdc-kxbmz
+23:55:26 | version=1.2.0    instance=v2         host=task-tracker-v2-68f9665bdc-kxbmz
+23:55:26 | version=1.2.0    instance=v2         host=task-tracker-v2-68f9665bdc-jwdjz
+23:55:27 | version=1.2.0    instance=v2         host=task-tracker-v2-68f9665bdc-jwdjz
+23:55:27 | version=1.2.0    instance=v2         host=task-tracker-v2-68f9665bdc-jwdjz
+23:55:27 | version=1.2.0    instance=v2         host=task-tracker-v2-68f9665bdc-jwdjz
+23:55:28 | version=1.2.0    instance=v2         host=task-tracker-v2-68f9665bdc-jwdjz
+---- ИТОГО: всего=10, ошибок=0 ----
+  1.2.0         10  (100.0%)

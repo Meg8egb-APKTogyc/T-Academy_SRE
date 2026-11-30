@@ -1,0 +1,18 @@
+{"id":1907,"title":"DZ8 state check 1795295696","description":null,"status":"NEW","priority":"MEDIUM","dueDate":null,"createdAt":"2026-11-21T21:14:57.323444608Z","projectId":null,"projectName":null}
+deleting backend-5f888fdc67-859fb
+pod "backend-5f888fdc67-859fb" deleted from task-tracker namespace
+deployment "backend" successfully rolled out
+task after pod deletion:
+info distribution:
+task id=1907 after pod deletion:
+{"id":1907,"title":"DZ8 state check 1795295696","description":null,"status":"NEW","priority":"MEDIUM","dueDate":null,"createdAt":"2026-11-21T21:14:57.323445Z","projectId":null,"projectName":null}info distribution (10):
+{"application":"task-tracker","version":"1.1.0","instanceId":"k8s","hostname":"backend-5f888fdc67-ctwjg"}
+{"application":"task-tracker","version":"1.1.0","instanceId":"k8s","hostname":"backend-5f888fdc67-ctwjg"}
+{"application":"task-tracker","version":"1.1.0","instanceId":"k8s","hostname":"backend-5f888fdc67-ctwjg"}
+{"application":"task-tracker","version":"1.1.0","instanceId":"k8s","hostname":"backend-5f888fdc67-ctwjg"}
+{"application":"task-tracker","version":"1.1.0","instanceId":"k8s","hostname":"backend-5f888fdc67-ctwjg"}
+{"application":"task-tracker","version":"1.1.0","instanceId":"k8s","hostname":"backend-5f888fdc67-ctwjg"}
+{"application":"task-tracker","version":"1.1.0","instanceId":"k8s","hostname":"backend-5f888fdc67-ctwjg"}
+{"application":"task-tracker","version":"1.1.0","instanceId":"k8s","hostname":"backend-5f888fdc67-ctwjg"}
+{"application":"task-tracker","version":"1.1.0","instanceId":"k8s","hostname":"backend-5f888fdc67-ctwjg"}
+{"application":"task-tracker","version":"1.1.0","instanceId":"k8s","hostname":"backend-5f888fdc67-ctwjg"}

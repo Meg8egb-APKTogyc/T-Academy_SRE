@@ -1,0 +1,43 @@
+===== SHADOW =====
+httproute.gateway.networking.k8s.io/task-tracker configured
+Пробрасываю :8888 -> envoy-gateway-system/svc/envoy-deploy-demo-eg-5fca8c15:80
+Трафик на http://localhost:8888/api/info (заголовок: нет). Ctrl-C — стоп.
+-------------------------------------------------------------------
+23:55:33 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-872np
+23:55:33 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-xqr4x
+23:55:33 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-872np
+23:55:34 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-872np
+23:55:34 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-xqr4x
+23:55:34 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-xqr4x
+23:55:35 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-872np
+23:55:35 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-xqr4x
+23:55:35 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-xqr4x
+23:55:36 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-872np
+23:55:36 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-872np
+23:55:36 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-xqr4x
+23:55:37 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-872np
+23:55:37 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-872np
+23:55:37 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-xqr4x
+23:55:38 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-xqr4x
+23:55:38 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-872np
+23:55:38 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-xqr4x
+23:55:39 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-872np
+23:55:39 | version=1.1.0    instance=v1         host=task-tracker-v1-7cb84768b4-xqr4x
+---- ИТОГО: всего=20, ошибок=0 ----
+  1.1.0         20  (100.0%)
+{"@timestamp":"2026-11-21T20:55:34.636280234Z","@version":"1","message":"Serving /api/info version=1.2.0 instance=v2 hostname=task-tracker-v2-68f9665bdc-kxbmz","logger_name":"ru.tbank.edu.tasktracker.controller.InstanceController","thread_name":"http-nio-8080-exec-6","level":"INFO","level_value":20000,"service.name":"task-tracker-backend"}
+{"@timestamp":"2026-11-21T20:55:34.958527462Z","@version":"1","message":"Serving /api/info version=1.2.0 instance=v2 hostname=task-tracker-v2-68f9665bdc-kxbmz","logger_name":"ru.tbank.edu.tasktracker.controller.InstanceController","thread_name":"http-nio-8080-exec-7","level":"INFO","level_value":20000,"service.name":"task-tracker-backend"}
+{"@timestamp":"2026-11-21T20:55:36.301337692Z","@version":"1","message":"Serving /api/info version=1.2.0 instance=v2 hostname=task-tracker-v2-68f9665bdc-kxbmz","logger_name":"ru.tbank.edu.tasktracker.controller.InstanceController","thread_name":"http-nio-8080-exec-1","level":"INFO","level_value":20000,"service.name":"task-tracker-backend"}
+{"@timestamp":"2026-11-21T20:55:36.625525778Z","@version":"1","message":"Serving /api/info version=1.2.0 instance=v2 hostname=task-tracker-v2-68f9665bdc-kxbmz","logger_name":"ru.tbank.edu.tasktracker.controller.InstanceController","thread_name":"http-nio-8080-exec-9","level":"INFO","level_value":20000,"service.name":"task-tracker-backend"}
+{"@timestamp":"2026-11-21T20:55:37.288574844Z","@version":"1","message":"Serving /api/info version=1.2.0 instance=v2 hostname=task-tracker-v2-68f9665bdc-kxbmz","logger_name":"ru.tbank.edu.tasktracker.controller.InstanceController","thread_name":"http-nio-8080-exec-2","level":"INFO","level_value":20000,"service.name":"task-tracker-backend"}
+{"@timestamp":"2026-11-21T20:55:37.625869776Z","@version":"1","message":"Serving /api/info version=1.2.0 instance=v2 hostname=task-tracker-v2-68f9665bdc-kxbmz","logger_name":"ru.tbank.edu.tasktracker.controller.InstanceController","thread_name":"http-nio-8080-exec-3","level":"INFO","level_value":20000,"service.name":"task-tracker-backend"}
+{"@timestamp":"2026-11-21T20:55:38.658159875Z","@version":"1","message":"Serving /api/info version=1.2.0 instance=v2 hostname=task-tracker-v2-68f9665bdc-kxbmz","logger_name":"ru.tbank.edu.tasktracker.controller.InstanceController","thread_name":"http-nio-8080-exec-4","level":"INFO","level_value":20000,"service.name":"task-tracker-backend"}
+{"@timestamp":"2026-11-21T20:55:39.30705544Z","@version":"1","message":"Serving /api/info version=1.2.0 instance=v2 hostname=task-tracker-v2-68f9665bdc-kxbmz","logger_name":"ru.tbank.edu.tasktracker.controller.InstanceController","thread_name":"http-nio-8080-exec-5","level":"INFO","level_value":20000,"service.name":"task-tracker-backend"}
+{"@timestamp":"2026-11-21T20:55:34.315386953Z","@version":"1","message":"Serving /api/info version=1.2.0 instance=v2 hostname=task-tracker-v2-68f9665bdc-jwdjz","logger_name":"ru.tbank.edu.tasktracker.controller.InstanceController","thread_name":"http-nio-8080-exec-1","level":"INFO","level_value":20000,"service.name":"task-tracker-backend"}
+{"@timestamp":"2026-11-21T20:55:35.289208804Z","@version":"1","message":"Serving /api/info version=1.2.0 instance=v2 hostname=task-tracker-v2-68f9665bdc-jwdjz","logger_name":"ru.tbank.edu.tasktracker.controller.InstanceController","thread_name":"http-nio-8080-exec-9","level":"INFO","level_value":20000,"service.name":"task-tracker-backend"}
+{"@timestamp":"2026-11-21T20:55:35.619150537Z","@version":"1","message":"Serving /api/info version=1.2.0 instance=v2 hostname=task-tracker-v2-68f9665bdc-jwdjz","logger_name":"ru.tbank.edu.tasktracker.controller.InstanceController","thread_name":"http-nio-8080-exec-3","level":"INFO","level_value":20000,"service.name":"task-tracker-backend"}
+{"@timestamp":"2026-11-21T20:55:35.958880368Z","@version":"1","message":"Serving /api/info version=1.2.0 instance=v2 hostname=task-tracker-v2-68f9665bdc-jwdjz","logger_name":"ru.tbank.edu.tasktracker.controller.InstanceController","thread_name":"http-nio-8080-exec-4","level":"INFO","level_value":20000,"service.name":"task-tracker-backend"}
+{"@timestamp":"2026-11-21T20:55:36.941549854Z","@version":"1","message":"Serving /api/info version=1.2.0 instance=v2 hostname=task-tracker-v2-68f9665bdc-jwdjz","logger_name":"ru.tbank.edu.tasktracker.controller.InstanceController","thread_name":"http-nio-8080-exec-5","level":"INFO","level_value":20000,"service.name":"task-tracker-backend"}
+{"@timestamp":"2026-11-21T20:55:37.962636939Z","@version":"1","message":"Serving /api/info version=1.2.0 instance=v2 hostname=task-tracker-v2-68f9665bdc-jwdjz","logger_name":"ru.tbank.edu.tasktracker.controller.InstanceController","thread_name":"http-nio-8080-exec-8","level":"INFO","level_value":20000,"service.name":"task-tracker-backend"}
+{"@timestamp":"2026-11-21T20:55:38.337526003Z","@version":"1","message":"Serving /api/info version=1.2.0 instance=v2 hostname=task-tracker-v2-68f9665bdc-jwdjz","logger_name":"ru.tbank.edu.tasktracker.controller.InstanceController","thread_name":"http-nio-8080-exec-7","level":"INFO","level_value":20000,"service.name":"task-tracker-backend"}
+{"@timestamp":"2026-11-21T20:55:38.976728061Z","@version":"1","message":"Serving /api/info version=1.2.0 instance=v2 hostname=task-tracker-v2-68f9665bdc-jwdjz","logger_name":"ru.tbank.edu.tasktracker.controller.InstanceController","thread_name":"http-nio-8080-exec-10","level":"INFO","level_value":20000,"service.name":"task-tracker-backend"}
